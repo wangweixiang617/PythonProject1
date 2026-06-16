@@ -11,7 +11,6 @@ print("Python路径:", sys.executable)
 print("sys.path:", sys.path)
 print("当前工作目录:", os.getcwd())
 print('aaa')
-print('bbb')
 
 accelerator = Accelerator()
 print(accelerator.device)
